@@ -1,0 +1,105 @@
+[submodule "java/not-ortalama-hesaplama"]
+	path = java/not-ortalama-hesaplama
+	url = https://github.com/Nogoza/1---Not-ortalama-Hesaplama.git
+[submodule "java/kdv-hesabi"]
+	path = java/kdv-hesabi
+	url = https://github.com/Nogoza/2-KDV-Hesabi.git
+[submodule "java/alan-hesaplama"]
+	path = java/alan-hesaplama
+	url = https://github.com/Nogoza/3-Alan-Hesaplama.git
+[submodule "java/taksimetre"]
+	path = java/taksimetre
+	url = https://github.com/Nogoza/4-Taksimetre.git
+[submodule "java/daire-alan-hesaplama"]
+	path = java/daire-alan-hesaplama
+	url = https://github.com/Nogoza/5-Daire-Alan-Hesaplama.git
+[submodule "java/beden-kitle-indeksi"]
+	path = java/beden-kitle-indeksi
+	url = https://github.com/Nogoza/6-Beden-Kitle-Indeksi-Hesaplama.git
+[submodule "java/manav"]
+	path = java/manav
+	url = https://github.com/Nogoza/7-Manav.git
+[submodule "java/hesap-makinesi"]
+	path = java/hesap-makinesi
+	url = https://github.com/Nogoza/8-Hesap-Makinesi.git
+[submodule "java/kullanici-girisi"]
+	path = java/kullanici-girisi
+	url = https://github.com/Nogoza/9-Kullanici-Girisi.git
+[submodule "java/ders-gecme-notu"]
+	path = java/ders-gecme-notu
+	url = https://github.com/Nogoza/10-DersGecmeNotu.git
+[submodule "java/sicaklik"]
+	path = java/sicaklik
+	url = https://github.com/Nogoza/11-Sicaklik.git
+[submodule "java/buyukten-kucuge-siralama"]
+	path = java/buyukten-kucuge-siralama
+	url = https://github.com/Nogoza/12-BuyuktenKucugeSiralama.git
+[submodule "java/burc-hesaplama"]
+	path = java/burc-hesaplama
+	url = https://github.com/Nogoza/13-BurcHesaplama.git
+[submodule "java/yolculuk-tutar-hesaplama"]
+	path = java/yolculuk-tutar-hesaplama
+	url = https://github.com/Nogoza/14-YolculukTutarHesaplama.git
+[submodule "java/cin-zodyagi"]
+	path = java/cin-zodyagi
+	url = https://github.com/Nogoza/15-CinZodyagi.git
+[submodule "java/artik-yil"]
+	path = java/artik-yil
+	url = https://github.com/Nogoza/16-ArtikYil.git
+[submodule "java/ortalamasal"]
+	path = java/ortalamasal
+	url = https://github.com/Nogoza/17-Ortalamasal.git
+[submodule "java/do-while-tek-cift"]
+	path = java/do-while-tek-cift
+	url = https://github.com/Nogoza/18-DoWhileTekCift.git
+[submodule "java/kuvvet-hesaplama"]
+	path = java/kuvvet-hesaplama
+	url = https://github.com/Nogoza/19-KuvvetHesaplama.git
+[submodule "java/kombinasyon"]
+	path = java/kombinasyon
+	url = https://github.com/Nogoza/20-Kombinasyon.git
+[submodule "java/uslu-sayilar"]
+	path = java/uslu-sayilar
+	url = https://github.com/Nogoza/21-UsluSayilar.git
+[submodule "java/basamak-toplama"]
+	path = java/basamak-toplama
+	url = https://github.com/Nogoza/22-BasamakSayilariniToplama.git
+[submodule "java/harmonik"]
+	path = java/harmonik
+	url = https://github.com/Nogoza/23-Harmonik.git
+[submodule "java/yildizlarla-ucgen"]
+	path = java/yildizlarla-ucgen
+	url = https://github.com/Nogoza/23.1-YildizlarlaUcgenYapimi.git
+[submodule "java/yildizlarla-elmas"]
+	path = java/yildizlarla-elmas
+	url = https://github.com/Nogoza/24-YildizlarlaElmasYapimi.git
+[submodule "java/atm-otomati"]
+	path = java/atm-otomati
+	url = https://github.com/Nogoza/24.1-AtmOtomati.git
+[submodule "java/atm-otomati-switchcase"]
+	path = java/atm-otomati-switchcase
+	url = https://github.com/Nogoza/25-AtmOtomatiSwitchCase.git
+[submodule "java/ebob-ekok"]
+	path = java/ebob-ekok
+	url = https://github.com/Nogoza/26-Ebob-Ekok--Hesaplama.git
+[submodule "java/min-max-deger"]
+	path = java/min-max-deger
+	url = https://github.com/Nogoza/27-Mix-Max-DegerHesaplama.git
+[submodule "java/mukemmel-sayi"]
+	path = java/mukemmel-sayi
+	url = https://github.com/Nogoza/28-MukemmelSayiHesaplama.git
+[submodule "java/ters-ucgen"]
+	path = java/ters-ucgen
+	url = https://github.com/Nogoza/29-TersUcgenYapimi.git
+[submodule "java/asal-sayilar"]
+	path = java/asal-sayilar
+	url = https://github.com/Nogoza/30-AsalSayilar.git
+[submodule "java/fibonacci"]
+	path = java/fibonacci
+	url = https://github.com/Nogoza/31-Fibonacci.git
+[submodule "java/metotlar-palindrom"]
+	path = java/metotlar-palindrom
+	url = https://github.com/Nogoza/32-MetotlarPalindrom.git
+[submodule "java/metotlar"]
+	path = java/metotlar
+	url = https://github.com/Nogoza/33-Metotlar.git
